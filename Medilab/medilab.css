@@ -1,0 +1,232 @@
+.navbar-brand {
+    margin-left: 58px;
+    color: rgb(26, 60, 107);
+}
+ .nav-item{
+    margin-left: 30px;
+    
+}
+.start {
+    position: sticky !important;
+    top: 0;
+}
+
+.nav-link {
+    color: black !important;
+}
+
+.nav-link:hover {
+    text-decoration: underline blue;
+    transition: 2s;
+}
+
+.deep{
+    margin-left: -22px !important;
+} 
+.bi {
+    background-image: url(hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.welc {
+    font-size: 40px;
+    color: rgb(26, 60, 107)
+}
+.learn{
+    width: 70%;
+    margin-left: 74px;
+    padding: 10px;
+} 
+.learn1 {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.hov:hover{ 
+    margin-top: -10px;
+   transition: all ease 0.6s;
+}
+.bi-bandaid{
+    color: rgb(52, 120, 176);
+}
+.info-card{
+    background: #f8f9fa;
+    border-radius: 7px;
+    box-shadow: 0 2px 4px rgb(30, 29, 29);
+    text-align: center;
+    padding-bottom: 10px;
+    margin-top: 15px 0;
+    transition: transform 0.2s ease;
+}
+.icon-circle{
+    width: 40px;
+    height: 40px;
+    background: rgb(21, 88, 197);
+    color: #fff;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px auto;
+}
+.count{
+    font-size: 32px;
+    font-weight: 700;
+}
+.label{
+    font-size: 16px;
+    color: #6c757d;
+}
+.section-title{
+    text-align: center;
+}
+.section-title h2{
+    font-size: 32px;
+    font-weight: 600;
+    color: rgb(34, 102, 154); 
+    margin-bottom: 10px;
+}
+.section-title h2::after{
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #007bff;
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+.section-title p{
+    margin: 10px auto 0;
+    color: #6c757d;
+    font-size: 16px;
+}
+.service-box{
+    background: #fff;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+    border: 2px solid #eee;
+}
+.service-box .icon{
+    font-size: 40px;
+    background: #0d6efd;
+    color: #fff;
+    padding: 20px;
+    border-radius: 7px;
+    display: inline-block;
+    margin-bottom: 20px;
+    box-shadow: 10px 5px rgba(13, 121, 210, 0.669);
+}
+.service-box h4{
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.service-box p{
+    color: #555;
+    font-size: 15px;
+}
+.service-box:hover{
+    background: #0d6efd;
+    color: #fff;
+}
+.service-box:hover .icon{
+    background: #fff;
+    color: #0d6efd;
+    box-shadow: 10px 5px #ffffffa2;
+}
+.service-box:hover p {
+    color: #f8f9fa;
+}
+.department-section{
+    padding: 60px 0;
+}
+.department-menu a{
+    display: block;
+    padding: 10px 15px;
+    columns: #333;
+    text-decoration: none;
+    border-left: 3px solid transparent;
+    transition: 0.3s;
+    font-weight: 500;
+}
+.department-menu a:hover, .department-menu a.active{
+    border-left: 3px solid #007bff;
+    color: #007bff;
+    background-color: #f8f9fa;
+}
+.department-content h3{
+    color: #007bff;
+    margin-bottom: 15px;
+}
+.department-content img{
+    max-width: 50%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+ .doctor-card {
+      text-align: center;
+      border: none;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(0,0,0,0.08);
+      border-radius: 15px;
+      padding: 20px;
+    }
+    .doctor-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+    .doctor-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    /* .social-icons a {
+      color: #0d6efd;
+      margin: 0 6px;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    .social-icons a:hover {
+      color: #0056b3;
+    } */
+    
+    /* Container spacing */
+    .faq-section {
+      padding: 60px 0;
+    }
+
+    /* Accordion header style */
+    .accordion-button {
+      font-weight: 600;
+      color: #0d6efd;
+      background-color: #eaf1ff;
+      border: none;
+      box-shadow: none;
+    }
+
+    /* Hover effect */
+    .accordion-button:hover {
+      background-color: #d9e6ff;
+    }
+
+    /* Active/expanded state */
+    .accordion-button:not(.collapsed) {
+      color: #fff;
+      background-color: #0d6efd;
+    }
+
+    /* Accordion body text */
+    .accordion-body {
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    /* Section title */
+    .section-title {
+      text-align: center;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
